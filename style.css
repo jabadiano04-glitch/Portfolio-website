@@ -1,0 +1,164 @@
+body{
+    margin:0;
+    background:#0A192F;
+    color:white;
+    font-family:Arial;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px;
+}
+
+/* LOGO */
+
+.logo{
+    width:120px;
+    height:auto;
+
+    background:#112240;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+    font-weight:bold;
+
+    border-radius:10px;
+}
+
+/* NAVIGATION */
+
+nav a{
+    color:white;
+    text-decoration:none;
+
+    margin-left:20px;
+
+    font-size:22px;
+}
+
+nav a:hover{
+    color:#00BFFF;
+}
+
+/* HERO SECTION */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    font-size:35px;
+}
+
+/* PROFILE PLACEHOLDER */
+
+.profile-placeholder{
+    width:400px;
+
+    margin:auto;
+    margin-top:30px;
+
+    padding:30px;
+
+    background:#112240;
+
+    border-radius:10px;
+
+    font-size:30px;
+}
+
+/* ABOUT */
+
+.about{
+    padding:50px;
+    min-height:300px;
+}
+
+.about h2{
+    font-size:50px;
+}
+
+.about p{
+    margin-top:50px;
+    font-size:30px;
+}
+
+/* PROJECTS */
+
+.projects{
+    padding:30px;
+}
+
+.projects h2{
+    font-size:50px;
+}
+
+.project-grid{
+    display:grid;
+
+    grid-template-columns:1fr 1fr 1fr;
+
+    gap:20px;
+
+    margin-top:30px;
+}
+
+/* PROJECT BOXES */
+
+.project-box{
+    background:#112240;
+
+    padding:50px;
+
+    font-size:30px;
+
+    border-radius:10px;
+
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+    padding:30px;
+}
+
+footer h2{
+    font-size:50px;
+}
+
+footer p{
+    font-size:25px;
+}
+
+/* SOCIALS */
+
+.socials{
+    display:flex;
+
+    gap:20px;
+
+    margin-top:30px;
+}
+
+.socials div{
+    background:#112240;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+}
